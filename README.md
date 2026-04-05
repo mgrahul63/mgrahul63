@@ -1,16 +1,73 @@
-## Hi there 👋
+# Hi there, I'm Rahul 👋
 
-<!--
-**mgrahul63/mgrahul63** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Full Stack Developer | MERN Stack
 
-Here are some ideas to get you started:
+I’m a passionate Full Stack Developer focused on building modern, scalable web applications using the MERN stack. I enjoy solving problems, learning new technologies, and creating clean user experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧑‍💻 About Me
+
+- 💻 Full Stack Developer (MERN)
+- 🎓 Computer Science Student
+- 🌱 Currently learning Advanced Backend & System Design
+- 🔥 Passionate about React & Modern Web Apps
+- 📍 Bangladesh
+
+---
+
+## 🚀 Tech Stack
+
+### Frontend
+- React
+- Next.js
+- JavaScript
+- HTML5
+- CSS3
+
+### Backend
+- Node.js
+- Express.js
+- PHP
+
+### Database
+- MongoDB
+- MySQL
+
+---
+
+## 🛠 Tools & Technologies
+
+- Git & GitHub
+- VS Code
+- Postman
+- Vite
+- npm
+
+---
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight)
+
+---
+
+## 🔥 Current Projects
+
+- 🛒 MERN E-commerce Website
+- 💬 MERN Chat Application
+- 🌦 Weather Dashboard
+
+---
+
+## 📫 Connect With Me
+
+- GitHub: https://github.com/yourusername
+- LinkedIn: Coming Soon
+- Portfolio: Coming Soon
+
+---
+
+⭐ Always Learning | Always Building
