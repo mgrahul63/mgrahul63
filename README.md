@@ -62,11 +62,12 @@ I’m a passionate Full Stack Developer focused on building modern, scalable web
 
 ---
 
-## 📫 Connect With Me
+## 📫 Connect With Me 
 
-- GitHub: https://github.com/yourusername
-- LinkedIn: Coming Soon
-- Portfolio: Coming Soon
+- GitHub: [https://github.com/mgrahul63](https://github.com/mgrahul63)
+- LinkedIn: [https://www.linkedin.com/in/mgrahul639/](https://www.linkedin.com/in/mgrahul639/)
+- Portfolio / Website: [https://mgrahul639.vercel.app/](https://mgrahul639.vercel.app/)
+- Facebook: [https://web.facebook.com/mgrahul639/](https://web.facebook.com/mgrahul639/)
 
 ---
 
