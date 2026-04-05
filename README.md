@@ -48,7 +48,7 @@ I’m a passionate Full Stack Developer focused on building modern, scalable web
 
 ## 📊 GitHub Stats
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight)
+![GitHub Stats]([https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=tokyonight](https://mgrahul639.vercel.app/))
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight)
 
